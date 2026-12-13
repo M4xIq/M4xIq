@@ -1,4 +1,4 @@
-# Ahmed Najeh Ali Alsmawi (M4xIq / im4x)
+# Ahmed Najeh Alsmawi (M4xIq / im4x)
 
 Security researcher and bug bounty hunter based in Baghdad, Iraq. I focus on web and API security, vulnerability research, and coordinated disclosure.
 
